@@ -12,6 +12,6 @@ Take a screenshot that shows the integration request and the Lambda function it 
 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
-**Your answer:**
+The function is book-analyzer-dev. Chalice created it because my Lab 07 function, book-analyzer-dev-analyze_new_book, is triggered by S3 events and does one job, while every @app.route handler is packaged into one new function that API Gateway invokes. All routes share this one function, while the Lab 07 function keeps handling only S3 uploads.
 
 ...
